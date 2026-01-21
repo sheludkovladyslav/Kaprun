@@ -1,0 +1,57 @@
+.notfound__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.notfound__icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.notfound__404 {
+  font-size: 48px;
+  margin-bottom: 5px;
+}
+
+.notfound__info {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.notfound__paragraph {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.notfound__button {
+  padding: 20px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+@media (min-width: 768px) {
+  .notfound__icon {
+    font-size: 48px;
+  }
+
+  .notfound__404 {
+    font-size: 60px;
+  }
+  .notfound__info {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+  .notfound__paragraph {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .notfound__button {
+    font-size: 18px;
+  }
+}

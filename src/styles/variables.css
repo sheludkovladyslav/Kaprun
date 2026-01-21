@@ -1,0 +1,9 @@
+:root {
+  /* colors */
+  --text-primary: #0f0f0f;
+  --text-secondary: #ffffff;
+  --btn-background: linear-gradient(90deg, #8b9dc3 0%, #94a6ae 100%);
+
+  /* fonts */
+  --font-primary: "Inter", sans-serif;
+}
