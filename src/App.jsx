@@ -13,7 +13,7 @@ function App() {
   return (
     <Routes>
       <Route element={<Layout />}>
-        <Route path="/home" element={<Home />}></Route>
+        <Route path="/" element={<Home />}></Route>
         <Route path="/info" element={<Info />}></Route>
       </Route>
 

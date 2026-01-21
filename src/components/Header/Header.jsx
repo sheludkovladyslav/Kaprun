@@ -18,6 +18,12 @@ export default function Header() {
     setOpened((prevState) => !prevState);
   };
 
+  const linkClicked = () => {
+    menu.current.classList.remove("menu__wrapper--active");
+
+    setOpened(false);
+  };
+
   return (
     <nav className="nav">
       <div className="nav__container container">
@@ -26,19 +32,32 @@ export default function Header() {
           <div className="menu__wrapper" ref={menu}>
             <ul className="menu__list menu">
               <li className="menu__item">
-                <a href="">Огляд</a>
+                <a href="" onClick={linkClicked}>
+                  Огляд
+                </a>
               </li>
               <li className="menu__item">
-                <a href="">Про сервіс</a>
+                <a href="" onClick={linkClicked}>
+                  Про сервіс
+                </a>
               </li>
-              <li className="menu__item menu__item--search">
-                <a href="">Наші послуги</a>
+              <li className="menu__item ">
+                <a href="" onClick={linkClicked}>
+                  Наші послуги
+                </a>
               </li>
-              <li className="menu__item menu__item--contact">
-                <a href="">Ваші відгуки</a>
+              <li className="menu__item">
+                <a href="" onClick={linkClicked}>
+                  Ваші відгуки
+                </a>
               </li>
-              <li>
-                <a href="">Запис</a>
+            </ul>
+
+            <ul className="menu__buttons">
+              <li className="menu__item menu__button button">
+                <a href="" onClick={linkClicked} className="">
+                  Запис
+                </a>
               </li>
             </ul>
           </div>
