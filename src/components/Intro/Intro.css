@@ -1,0 +1,25 @@
+.intro__img--container {
+  height: 240px;
+}
+
+.intro__category {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.intro__title {
+  font-weight: 900;
+  font-size: 28px;
+  line-height: calc(52 / 28);
+  margin-bottom: 5px;
+}
+
+.intro__description {
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: calc(24 / 14);
+}
+
+.intro__about {
+  line-height: calc(24 / 14);
+}

@@ -1,5 +1,10 @@
 import { useState } from "react";
+import { Intro } from "./Intro/Intro";
 
 export const Home = () => {
-  return <></>;
+  return (
+    <>
+      <Intro></Intro>
+    </>
+  );
 };

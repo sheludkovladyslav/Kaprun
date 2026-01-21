@@ -46,6 +46,10 @@
   background-color: transparent;
 }
 
+.menu__wrapper {
+  background-color: var(--menu-background);
+}
+
 .menu__wrapper.menu__wrapper--active {
   transform: translateY(0);
 }

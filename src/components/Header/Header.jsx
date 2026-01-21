@@ -26,7 +26,7 @@ export default function Header() {
 
   return (
     <nav className="nav">
-      <div className="nav__container container">
+      <div className="nav__container">
         <Logo></Logo>
         <div className="nav__menu menu">
           <div className="menu__wrapper" ref={menu}>
