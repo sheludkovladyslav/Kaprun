@@ -2,7 +2,7 @@ import "./Footer.css";
 import img from "../../assets/footer/flagUkraine.png";
 import Navigation from "./navigation/Navigation";
 import Content from "./content/Content";
-import Socials from "./socials/socials";
+import Socials from "./Socials/Socials";
 
 export default function Footer() {
   return (
