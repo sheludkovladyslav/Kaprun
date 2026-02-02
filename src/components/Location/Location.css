@@ -1,0 +1,33 @@
+.location__img--container {
+  height: 240px;
+}
+
+.location__title {
+  margin-bottom: 10px;
+}
+
+.location__paragraph {
+  margin-bottom: 15px;
+}
+
+@media (min-width: 768px) {
+  .location__img--container,
+  .map {
+    height: 450px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .map,
+  .location__img--container {
+    height: 586px;
+  }
+  .location__title {
+    margin-bottom: 15px;
+  }
+
+  .location__paragraph {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+}

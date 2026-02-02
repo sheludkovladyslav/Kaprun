@@ -1,8 +1,11 @@
 import "./Section.css";
 
-export const Section = ({ children, style, img, side, color }) => {
+export const Section = ({ children, style, img, side, color, id }) => {
   return (
-    <section className={`${style} main__${style} color__${color} section`}>
+    <section
+      className={`${style} main__${style} color__${color} section`}
+      id={id}
+    >
       <div className={`${style}__main--content main__content side__${side}`}>
         <div className={`${style}__img--container img--container`}>
           <img

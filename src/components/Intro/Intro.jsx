@@ -3,9 +3,17 @@ import { Section } from "../Section/Section";
 import photo from "../../assets/intro/service.jpg";
 export const Intro = () => {
   return (
-    <Section img={photo} style={"intro"} side={"right"} color={"sandy"}>
+    <Section
+      img={photo}
+      style={"intro"}
+      side={"right"}
+      color={"sandy"}
+      id={"intro"}
+    >
       <p className="intro__category">Огляд</p>
-      <h2 className="intro__title title">Автосервіс «KAPRUN»</h2>
+      <h2 className="intro__title title" id="intro">
+        Автосервіс «KAPRUN»
+      </h2>
       <p className="intro__description">
         У нас ви можете придбати необхідні запчастини, а фахівці з досвідом
         допоможуть з ремонтом та обсулуговуванням вашого автомобіля.

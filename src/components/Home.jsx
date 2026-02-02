@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Intro } from "./Intro/Intro";
 import About from "./About/About";
 import Products from "./Products/Products";
+import Location from "./Location/Location";
 
 export const Home = () => {
   return (
@@ -9,6 +10,7 @@ export const Home = () => {
       <Intro></Intro>
       <About></About>
       <Products></Products>
+      <Location></Location>
     </>
   );
 };

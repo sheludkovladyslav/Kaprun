@@ -6,7 +6,13 @@ import { Link } from "react-router-dom";
 export default function About() {
   return (
     <>
-      <Section img={img} style={"about"} side={"left"} color={"green"}>
+      <Section
+        img={img}
+        style={"about"}
+        side={"left"}
+        color={"green"}
+        id={"about"}
+      >
         <h2 className="about__title title">Коротко про сервіс</h2>
         <p className="about__paragraph">
           Наш автосервіс розташований у місті Борислав та пропонує клієнтам

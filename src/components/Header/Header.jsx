@@ -6,6 +6,7 @@ import { TbMenu2 } from "react-icons/tb";
 import { IoCloseSharp } from "react-icons/io5";
 import { Logo } from "../Logo/Logo";
 import "./Header.css";
+import { Link } from "react-router-dom";
 
 export default function Header() {
   const [isOpened, setOpened] = useState(false);
@@ -32,22 +33,22 @@ export default function Header() {
           <div className="menu__wrapper" ref={menu}>
             <ul className="menu__list menu">
               <li className="menu__item">
-                <a href="" onClick={linkClicked}>
+                <a href="#intro" onClick={linkClicked}>
                   Огляд
                 </a>
               </li>
               <li className="menu__item">
-                <a href="" onClick={linkClicked}>
+                <a href="#about" onClick={linkClicked}>
                   Про сервіс
                 </a>
               </li>
               <li className="menu__item ">
-                <a href="" onClick={linkClicked}>
+                <Link to={"/Products"} onClick={linkClicked}>
                   Наші послуги
-                </a>
+                </Link>
               </li>
               <li className="menu__item">
-                <a href="" onClick={linkClicked}>
+                <a href="#reviews" onClick={linkClicked}>
                   Ваші відгуки
                 </a>
               </li>
