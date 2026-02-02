@@ -9,6 +9,7 @@ body {
   font-weight: 400;
   font-size: 14px;
   color: var(--text-primary);
+  height: 100vh;
   line-height: calc(24 / 14);
 }
 
@@ -25,6 +26,16 @@ body {
 
 .color__green {
   background-color: var(--background-green);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 .title {

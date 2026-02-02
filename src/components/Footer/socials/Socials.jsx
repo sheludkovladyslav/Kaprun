@@ -8,6 +8,7 @@ export default function Socials() {
             <a
               href="https://www.instagram.com/antonblinda/"
               className="socials__link"
+              target="_about"
             >
               Instagram
             </a>
@@ -16,6 +17,7 @@ export default function Socials() {
             <a
               href="https://www.facebook.com/profile.php?id=61583011256645"
               className="socials__link"
+              target="_about"
             >
               Facebook
             </a>

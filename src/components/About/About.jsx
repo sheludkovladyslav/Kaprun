@@ -1,7 +1,7 @@
 import { Section } from "../Section/Section";
 import "./About.css";
 import img from "../../assets/about/about.jpg";
-import { Link } from "react-router-dom";
+import { HashLink } from "react-router-hash-link";
 
 export default function About() {
   return (
@@ -22,7 +22,9 @@ export default function About() {
           діагностичне обладнання та індивідуальний підхід до кожного автом
         </p>
         <div className="btn__container about__button button">
-          <Link to={"/Products"}>До наших послуг</Link>
+          <HashLink smooth to={"/Products#overview"}>
+            Більше про послуги
+          </HashLink>{" "}
         </div>
       </Section>
     </>

@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { HashLink } from "react-router-hash-link";
 
 export default function Navigation() {
@@ -8,10 +7,14 @@ export default function Navigation() {
         <h3 className="navigation__title footer__title">Навігація</h3>
         <ul className="navigation__list">
           <li className="navigation__item">
-            <Link to={""}>Головна</Link>
+            <HashLink smooth to={"#intro"}>
+              Головна
+            </HashLink>
           </li>
           <li className="navigation__item">
-            <Link to={"/Products"}>Наші послуги</Link>
+            <HashLink smooth to={"/Products#overview"}>
+              Наші послуги
+            </HashLink>
           </li>
           <li className="navigation__item">
             <HashLink smooth to={"/Info#signup"}>
@@ -19,12 +22,7 @@ export default function Navigation() {
             </HashLink>
           </li>
           <li className="navigation__item">
-            <HashLink smooth to={"/Info#contacts"}>
-              Контакти
-            </HashLink>
-          </li>
-          <li className="navigation__item">
-            <HashLink smooth to={"/Info#reviews"}>
+            <HashLink smooth to={"/#reviews"}>
               Залишити відгук
             </HashLink>
           </li>

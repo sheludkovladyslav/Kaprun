@@ -1,5 +1,5 @@
 import navLogo from "../../assets/header/logo.svg";
-import { Link } from "react-router-dom";
+import { HashLink } from "react-router-hash-link";
 
 export const Logo = () => {
   return (
@@ -7,9 +7,9 @@ export const Logo = () => {
       {/* <div className="logo__container">
         <img src={navLogo} alt="" className="logo__picture" />
       </div> */}
-      <Link to={""} className="logo__text logo__text--footer">
+      <HashLink smooth to={"/#intro"} className="logo__text logo__text--footer">
         Kaprun
-      </Link>
+      </HashLink>
     </div>
   );
 };

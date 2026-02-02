@@ -1,0 +1,65 @@
+.enroll__container {
+  max-width: 357px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 0 35px 0;
+}
+
+.enroll__title {
+  font-size: 36px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.enroll__button {
+  display: inline-flex;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+}
+
+.enroll__paragraph {
+  font-size: 15px;
+}
+
+.enroll__paragraph--info {
+  margin-bottom: 10px;
+}
+
+.enroll__paragraph--time {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .enroll__paragraph {
+    font-size: 16px;
+    line-height: calc(28 / 16);
+  }
+
+  .enroll__container {
+    max-width: 600px;
+    padding: 43px 0 43px 0;
+  }
+
+  .enroll__button {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .enroll__paragraph {
+    font-size: 18px;
+  }
+
+  .enroll__container {
+    max-width: 744px;
+    padding: 73px 0 73px 0;
+  }
+
+  .enroll__button {
+    font-size: 16px;
+  }
+
+  .enroll__title {
+    font-size: 46px;
+  }
+}

@@ -5,6 +5,7 @@
 
 .main__footer {
   background-color: var(--background-footer);
+  align-items: flex-end;
 }
 
 .footer__container {

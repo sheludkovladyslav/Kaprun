@@ -1,7 +1,7 @@
 import { Section } from "../Section/Section";
 import "./Products.css";
 import img from "../../assets/products/available-products.jpg";
-import { Link } from "react-router-dom";
+import { HashLink } from "react-router-hash-link";
 
 export default function Products() {
   return (
@@ -31,7 +31,9 @@ export default function Products() {
         </ul>
 
         <div className="btn__container products__button button">
-          <Link to={"/Products"}>Більше про послуги</Link>
+          <HashLink smooth to={"/Products#overview"}>
+            Більше про послуги
+          </HashLink>
         </div>
       </Section>
     </>

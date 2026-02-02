@@ -1,5 +1,6 @@
 import "./Intro.css";
 import { Section } from "../Section/Section";
+import { HashLink } from "react-router-hash-link";
 import photo from "../../assets/intro/service.jpg";
 export const Intro = () => {
   return (
@@ -23,9 +24,9 @@ export const Intro = () => {
       </p>
 
       <div className="btn__container intro__button button">
-        <a href="#enroll" className="">
+        <HashLink smooth to={"/Info#enroll"} className="">
           Звернутися до сервісного партнера
-        </a>
+        </HashLink>
       </div>
     </Section>
   );

@@ -1,3 +1,9 @@
+import InfoSignup from "./Info/InfoSignup/InfoSignup";
+
 export const Info = () => {
-  return <></>;
+  return (
+    <>
+      <InfoSignup></InfoSignup>
+    </>
+  );
 };
