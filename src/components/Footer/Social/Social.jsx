@@ -1,4 +1,4 @@
-export default function Socials() {
+export default function Social() {
   return (
     <>
       <div className="footer__socials socials">

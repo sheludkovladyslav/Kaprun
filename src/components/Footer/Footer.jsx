@@ -2,7 +2,7 @@ import "./Footer.css";
 import img from "../../assets/footer/flagUkraine.png";
 import Navigation from "./navigation/Navigation";
 import Content from "./content/Content";
-import Socials from "./Socials/Socials";
+import Social from "./Social/Social";
 
 export default function Footer() {
   return (
@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="footer__container">
         <Navigation></Navigation>
         <Content></Content>
-        <Socials></Socials>
+        <Social></Social>
 
         <div className="footer__img--container">
           <img src={img} alt="" className="footer__img" />
