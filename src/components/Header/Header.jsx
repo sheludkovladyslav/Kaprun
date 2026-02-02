@@ -7,6 +7,7 @@ import { IoCloseSharp } from "react-icons/io5";
 import { Logo } from "../Logo/Logo";
 import "./Header.css";
 import { Link } from "react-router-dom";
+import { HashLink } from "react-router-hash-link";
 
 export default function Header() {
   const [isOpened, setOpened] = useState(false);
@@ -33,14 +34,14 @@ export default function Header() {
           <div className="menu__wrapper" ref={menu}>
             <ul className="menu__list menu">
               <li className="menu__item">
-                <a href="#intro" onClick={linkClicked}>
+                <HashLink smooth to="/#intro" onClick={linkClicked}>
                   Огляд
-                </a>
+                </HashLink>
               </li>
               <li className="menu__item">
-                <a href="#about" onClick={linkClicked}>
+                <HashLink smooth to="/#about" onClick={linkClicked}>
                   Про сервіс
-                </a>
+                </HashLink>
               </li>
               <li className="menu__item ">
                 <Link to={"/Products"} onClick={linkClicked}>
@@ -48,17 +49,17 @@ export default function Header() {
                 </Link>
               </li>
               <li className="menu__item">
-                <a href="#reviews" onClick={linkClicked}>
+                <HashLink smooth to="/#reviews" onClick={linkClicked}>
                   Ваші відгуки
-                </a>
+                </HashLink>
               </li>
             </ul>
 
             <ul className="menu__buttons">
               <li className="menu__item menu__button button">
-                <a href="" onClick={linkClicked} className="">
+                <HashLink smooth to={"/Info#signup"} onClick={linkClicked}>
                   Запис
-                </a>
+                </HashLink>
               </li>
             </ul>
           </div>

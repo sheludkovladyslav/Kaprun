@@ -4,6 +4,7 @@ import About from "./About/About";
 import Products from "./Products/Products";
 import Location from "./Location/Location";
 import Reviews from "./Reviews/Reviews";
+import Signup from "./signup/Signup";
 
 export const Home = () => {
   return (
@@ -13,6 +14,7 @@ export const Home = () => {
       <Products></Products>
       <Location></Location>
       <Reviews></Reviews>
+      <Signup></Signup>
     </>
   );
 };

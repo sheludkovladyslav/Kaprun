@@ -1,5 +1,5 @@
-import React from "react";
 import navLogo from "../../assets/header/logo.svg";
+import { Link } from "react-router-dom";
 
 export const Logo = () => {
   return (
@@ -7,9 +7,9 @@ export const Logo = () => {
       {/* <div className="logo__container">
         <img src={navLogo} alt="" className="logo__picture" />
       </div> */}
-      <a href="" className="logo__text logo__text--footer">
+      <Link to={""} className="logo__text logo__text--footer">
         Kaprun
-      </a>
+      </Link>
     </div>
   );
 };

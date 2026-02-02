@@ -32,6 +32,10 @@
     margin-bottom: 30px;
   }
 
+  .reviews__img--container {
+    height: 914px;
+  }
+
   .reviews__item {
     flex-basis: calc((100% - 30px) / 2);
   }

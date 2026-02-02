@@ -91,7 +91,6 @@
   }
 
   .nav__container {
-    padding-inline: 0;
     max-width: 768px;
     margin: 0 auto;
   }
@@ -100,6 +99,7 @@
 @media (min-width: 1024px) {
   .nav__container {
     padding: 30px 50px;
+    padding-inline: 0;
   }
 
   .logo__text {
