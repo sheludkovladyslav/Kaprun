@@ -1,0 +1,38 @@
+.reviews__img--container {
+  height: 240px;
+}
+
+.reviews__list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.reviews__item {
+  flex-basis: calc((100% - 20px) / 2);
+}
+
+.reviews__title {
+  margin-bottom: 20px;
+}
+
+.reviews__button {
+  padding: 15px 30px;
+}
+
+@media (min-width: 768px) {
+  .reviews__img--container {
+    height: 863px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .reviews__title {
+    margin-bottom: 30px;
+  }
+
+  .reviews__item {
+    flex-basis: calc((100% - 30px) / 2);
+  }
+}

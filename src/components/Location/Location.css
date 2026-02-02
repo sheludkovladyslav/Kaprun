@@ -1,4 +1,5 @@
-.location__img--container {
+.location__img--container,
+.map {
   height: 240px;
 }
 
