@@ -6,7 +6,13 @@ import { Link } from "react-router-dom";
 export default function Products() {
   return (
     <>
-      <Section img={img} side={"right"} style={"products"} color={"sandy"}>
+      <Section
+        img={img}
+        side={"right"}
+        style={"products"}
+        color={"sandy"}
+        id={"available-products"}
+      >
         <p className="products__about">
           Вирушайте в технічну подорож разом з Kaprun
         </p>
