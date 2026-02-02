@@ -89,6 +89,12 @@
   .menu__list {
     margin-bottom: 40px;
   }
+
+  .nav__container {
+    padding-inline: 0;
+    max-width: 768px;
+    margin: 0 auto;
+  }
 }
 
 @media (min-width: 1024px) {

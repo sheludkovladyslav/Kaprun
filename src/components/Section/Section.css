@@ -3,8 +3,18 @@
 }
 
 @media (min-width: 768px) {
-  .section {
+  .main__content {
     display: flex;
+    max-width: 768px;
+  }
+
+  .side__right {
     flex-direction: row-reverse;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main__content {
+    max-width: 1024px;
   }
 }

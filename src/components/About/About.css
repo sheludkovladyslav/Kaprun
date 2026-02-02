@@ -1,0 +1,46 @@
+.about__img--container {
+  width: 100vw;
+  height: 240px;
+}
+
+.main__about {
+  background-color: var(--background-green);
+}
+
+.about__title {
+  margin-bottom: 10px;
+}
+
+.about__button {
+  padding: 16px 27px;
+}
+
+.about__paragraph {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .about__img--container {
+    width: 384px;
+    height: 474px;
+  }
+
+  .about__title {
+    margin-bottom: 20px;
+  }
+
+  .about__paragraph {
+    margin-bottom: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about__img--container {
+    width: 512px;
+    height: 548px;
+  }
+
+  .about__button {
+    padding: 16px 38px;
+  }
+}
