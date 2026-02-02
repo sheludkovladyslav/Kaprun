@@ -1,0 +1,24 @@
+.overview__img--container {
+  height: 240px;
+}
+
+.overview__ours {
+  margin-bottom: 25px;
+}
+
+.overview__paragraph {
+  margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+  .overview__img--container {
+    height: 651px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .overview__title {
+    font-size: 44px;
+    margin-bottom: 10px;
+  }
+}

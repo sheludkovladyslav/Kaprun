@@ -1,13 +1,23 @@
 import "./Section.css";
 
-export const Section = ({ children, style, img, side, color, id }) => {
+export const Section = ({
+  children,
+  style,
+  img,
+  side,
+  color,
+  id,
+  isService,
+}) => {
   return (
     <section
       className={`${style} main__${style} color__${color} section`}
       id={id}
     >
-      <div className={`${style}__main--content main__content side__${side}`}>
-        <div className={`${style}__img--container img--container`}>
+      <div className={`${style}__main--content main__content side__${side} `}>
+        <div
+          className={`${style}__img--container img--container ${isService}__img--container`}
+        >
           <img
             src={img}
             alt="Зображення автосервісу Kaprun"

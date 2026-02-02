@@ -1,0 +1,65 @@
+.service__img--container {
+  height: 240px;
+}
+
+.service__title {
+  margin-bottom: 10px;
+}
+
+.service__list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+@media (min-width: 768px) {
+  .service__img--container {
+    height: 484px;
+  }
+  .tyres__img--container {
+    height: 615px;
+  }
+
+  .diagnostic__img--container {
+    height: 454px;
+  }
+
+  .climate__img--container {
+    height: 432px;
+  }
+
+  .electric__img--container {
+    height: 417px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .service__img--container {
+    height: 504px;
+  }
+  .tyres__img--container {
+    height: 637px;
+  }
+
+  .diagnostic__img--container {
+    height: 474px;
+  }
+
+  .climate__img--container {
+    height: 448px;
+  }
+
+  .electric__img--container {
+    height: 433px;
+  }
+
+  .service__list {
+    font-size: 16px;
+    gap: 15px;
+  }
+
+  .service__title {
+    margin-bottom: 20px;
+  }
+}
