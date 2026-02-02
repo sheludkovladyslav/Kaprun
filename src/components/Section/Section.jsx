@@ -2,7 +2,7 @@ import "./Section.css";
 
 export const Section = ({ children, style, img }) => {
   return (
-    <section className={`${style} main__${style}`}>
+    <section className={`${style} main__${style} section`}>
       <div className={`${style}__img--container img--container`}>
         <img
           src={img}

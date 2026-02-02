@@ -1,3 +1,10 @@
 .img {
   object-fit: cover;
 }
+
+@media (min-width: 768px) {
+  .section {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+}

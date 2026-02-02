@@ -11,26 +11,57 @@ body {
 .button {
   background: var(--btn-background);
   color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.section {
+  margin: 0 auto;
+  max-width: 1440px;
 }
 
 .container {
   max-width: 370px;
   padding: 35px 0;
-  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 .img {
-  width: 100vw;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section {
+    margin: 0 auto;
+  }
 }
 
 @media (min-width: 768px) {
   .container {
     max-width: 300px;
   }
+
+  .section {
+    display: flex;
+    justify-content: space-around;
+  }
 }
 
 @media (min-width: 1024px) {
   .container {
     max-width: 400px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .button {
+    font-size: 15px;
+  }
+
+  body {
+    font-size: 15px;
+    line-height: calc(24 / 15);
   }
 }

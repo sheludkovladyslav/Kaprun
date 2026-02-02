@@ -1,3 +1,7 @@
+.main__intro {
+  background-color: var(--background-sandy);
+}
+
 .intro__img--container {
   height: 240px;
 }
@@ -22,4 +26,53 @@
 
 .intro__about {
   line-height: calc(24 / 14);
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.intro__button {
+  padding: 16px 23px;
+  border-radius: 5px;
+  display: inline-flex;
+}
+
+@media (min-width: 768px) {
+  .intro__img--container {
+    height: 486px;
+    width: 384px;
+  }
+
+  .intro__category {
+    margin-bottom: 15px;
+  }
+
+  .intro__title {
+    margin-bottom: 15px;
+    font-size: 32px;
+    line-height: calc(52 / 32);
+  }
+}
+
+@media (min-width: 1040px) {
+  .intro__img--container {
+    height: 512px;
+    width: 512px;
+  }
+
+  .intro__category {
+    margin-bottom: 20px;
+    font-size: 15px;
+  }
+
+  .intro__title {
+    margin-bottom: 20px;
+    font-size: 46px;
+    line-height: calc(52 / 46);
+  }
+
+  .intro__about {
+    margin-bottom: 20px;
+    font-size: 15px;
+    max-width: 332px;
+  }
 }

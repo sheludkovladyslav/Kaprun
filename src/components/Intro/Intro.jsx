@@ -10,10 +10,15 @@ export const Intro = () => {
         У нас ви можете придбати необхідні запчастини, а фахівці з досвідом
         допоможуть з ремонтом та обсулуговуванням вашого автомобіля.
       </p>
-      <p className="intro_about">
+      <p className="intro__about">
         "Kaprun" — це якість, довговічність та надійність.
       </p>
-      <a href="#enroll">Звернутися до сервісного партнера</a>
+
+      <div className="btn__container intro__button button">
+        <a href="#enroll" className="">
+          Звернутися до сервісного партнера
+        </a>
+      </div>
     </Section>
   );
 };

@@ -5,7 +5,7 @@ import { useState } from "react";
 import { Route, Routes } from "react-router-dom";
 import { Home } from "./components/Home";
 import { Info } from "./components/Info";
-import Header from "./components/header/Header";
+import Header from "./components/Header/Header";
 import { NotFound } from "./components/404/NotFound";
 import { Layout } from "./components/Layout/Layout";
 
