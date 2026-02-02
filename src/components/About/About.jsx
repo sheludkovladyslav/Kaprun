@@ -1,11 +1,12 @@
 import { Section } from "../Section/Section";
 import "./About.css";
 import img from "../../assets/about/about.jpg";
+import { Link } from "react-router-dom";
 
 export default function About() {
   return (
     <>
-      <Section img={img} style={"about"} side={"left"}>
+      <Section img={img} style={"about"} side={"left"} color={"green"}>
         <h2 className="about__title title">Коротко про сервіс</h2>
         <p className="about__paragraph">
           Наш автосервіс розташований у місті Борислав та пропонує клієнтам
@@ -15,10 +16,8 @@ export default function About() {
           діагностичне обладнання та індивідуальний підхід до кожного автом
         </p>
         <div className="btn__container about__button button">
-          <a href="#enroll" className="">
-            До наших послуг
-          </a>
-        </div>{" "}
+          <Link to={"/Products"}>До наших послуг</Link>
+        </div>
       </Section>
     </>
   );

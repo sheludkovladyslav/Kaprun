@@ -12,7 +12,7 @@ export const NotFound = () => {
         <p className="notfound__paragraph">
           Ми будемо раді бачити вас разом з Kaprun!
         </p>
-        <Link to={"/Home"} className="notfound__button button">
+        <Link to={"/"} className="notfound__button button">
           На головну сторінку
         </Link>
       </div>

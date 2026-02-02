@@ -3,7 +3,7 @@ import { Section } from "../Section/Section";
 import photo from "../../assets/intro/service.jpg";
 export const Intro = () => {
   return (
-    <Section img={photo} style={"intro"} side={"right"}>
+    <Section img={photo} style={"intro"} side={"right"} color={"sandy"}>
       <p className="intro__category">Огляд</p>
       <h2 className="intro__title title">Автосервіс «KAPRUN»</h2>
       <p className="intro__description">
