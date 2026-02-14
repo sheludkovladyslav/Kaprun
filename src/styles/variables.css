@@ -2,10 +2,15 @@
   /* colors */
   --text-primary: #0f0f0f;
   --text-secondary: #ffffff;
-  --btn-background: linear-gradient(90deg, #8b9dc3 0%, #94a6ae 100%);
+  --btn-background: linear-gradient(
+    135deg,
+    #f6ccd4 0%,
+    #d42f5f 50%,
+    #744a96 100%
+  );
   --menu-background: #ffffff;
-  --background-sandy: #dedad4;
-  --background-green: #c6dfc6;
+  --background-sandy: #c2d1ec;
+  --background-green: #ceb0b7;
   --background-footer: #33302e;
   --review-accent: #7c7c7c;
   --footer-title: #adacab;
