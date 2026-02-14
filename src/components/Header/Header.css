@@ -1,6 +1,6 @@
 .logo__container {
-  width: 60px;
-  height: 60px;
+  width: 100px;
+  height: 100px;
 }
 
 .logo__text {
@@ -38,6 +38,9 @@
 .logo__text {
   font-weight: 800;
   font-size: 24px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
 }
 
 .open__btn {
@@ -146,5 +149,9 @@
 @media (min-width: 768px) {
   .menu__wrapper--active {
     padding-top: 35%;
+  }
+
+  .menu__buttons {
+    min-width: 235px;
   }
 }
