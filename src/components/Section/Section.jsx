@@ -14,7 +14,9 @@ export const Section = ({
       className={`${style} main__${style} color__${color} section`}
       id={id}
     >
-      <div className={`${style}__main--content main__content side__${side} `}>
+      <div
+        className={`${style}__main--content main__content side__${side} color__${color} `}
+      >
         <div
           className={`${style}__img--container img--container ${isService}__img--container`}
         >

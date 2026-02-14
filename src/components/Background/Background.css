@@ -1,0 +1,73 @@
+@media (min-width: 1024px) {
+  .section {
+    position: relative;
+  }
+
+  .section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    opacity: 0.3;
+    z-index: 0;
+  }
+
+  .main__content {
+    z-index: 100;
+    position: relative;
+  }
+
+  .intro::before,
+  .overview::before {
+    background-image:
+      url("../../assets/background/BackgroundSchemes.png"),
+      url("../../assets/background/BackgroundSpring.png");
+    background-position: left, right;
+  }
+
+  .about::before,
+  .tyres::before {
+    background-image:
+      url("../../assets/background/BackgroundArm.png"),
+      url("../../assets/background/BackgroundGears.png");
+    background-position: left, right;
+  }
+
+  .products::before,
+  .diagnostic::before {
+    background-image:
+      url("../../assets/background/BackgroundPiston.png"),
+      url("../../assets/background/BackgroundBreaks.png");
+    background-position: left, right;
+    background-size: 800px 600px;
+  }
+
+  .climate::before,
+  .location::before {
+    background-image:
+      url("../../assets/background/BackgroundSpring.png"),
+      url("../../assets/background/BackgroundGears.png");
+    background-position: left, right;
+    background-size: 800px 600px;
+  }
+
+  .electric::before {
+    background-image:
+      url("../../assets/background/BackgroundBreaks.png"),
+      url("../../assets/background/BackgroundArm.png");
+    background-position: left, right;
+    background-size: 800px 550px;
+  }
+
+  .service::before,
+  .signup::before {
+    background-image:
+      url("../../assets/background/BackgroundPiston.png"),
+      url("../../assets/background/BackgroundSpring.png");
+    background-position: left, right;
+    background-size: 1000px 650px;
+  }
+}

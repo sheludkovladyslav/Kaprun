@@ -1,6 +1,7 @@
 import "./styles/reset.css";
 import "./styles/common.css";
 import "./styles/variables.css";
+import "./components/Background/Background.css";
 import { useState } from "react";
 import { Route, Routes } from "react-router-dom";
 import { Home } from "./components/Home";
