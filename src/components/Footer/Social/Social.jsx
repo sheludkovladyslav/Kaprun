@@ -23,8 +23,8 @@ export default function Social() {
             </a>
           </li>
           <li className="socials__item">
-            <a href="tel:380676728066" className="socials__link">
-              Tel: +380676728066
+            <a href="tel:+380 (96) 950 39 90" className="socials__link">
+              Tel: +380 (96) 950 39 90
             </a>
           </li>
         </ul>

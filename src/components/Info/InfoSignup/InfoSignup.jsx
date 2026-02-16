@@ -17,7 +17,7 @@ export default function InfoSignup() {
             подбати про ваш автомобіль з увагою і професіоналізмом.
           </p>
           <div className="btn__container enroll__button button">
-            <a href="tel:380676728066">Записатись (+380676728066)</a>
+            <a href="tel:380676728066">Записатись +380 (96) 950 39 90 </a>
           </div>
           <p className="enroll__paragraph enroll__paragraph--visit">
             Якщо ви не маєте запису і потребуєте термінової допомоги,
