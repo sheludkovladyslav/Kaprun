@@ -6,7 +6,13 @@ export const Logo = () => {
     <div className={`nav__logo logo`}>
       <HashLink smooth to={"/#intro"} className="logo__text logo__text--footer">
         <div className="logo__container">
-          <img src={navLogo} alt="" className="logo__picture" />
+          <img
+            src={navLogo}
+            alt=""
+            className="logo__picture"
+            loading="lazy"
+            decoding="async"
+          />
         </div>
         Kaprun
       </HashLink>

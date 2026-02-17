@@ -24,6 +24,8 @@ export const Section = ({
             src={img}
             alt="Зображення автосервісу Kaprun"
             className={`${style}__img img`}
+            loading="lazy"
+            decoding="async"
           />
         </div>
         <div className={`${style}__container container`}>{children}</div>

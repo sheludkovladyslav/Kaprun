@@ -13,7 +13,13 @@ export default function Footer() {
         <Social></Social>
 
         <div className="footer__img--container">
-          <img src={img} alt="" className="footer__img" />
+          <img
+            src={img}
+            alt=""
+            className="footer__img"
+            loading="lazy"
+            decoding="async"
+          />
         </div>
       </div>
     </>
