@@ -21,7 +21,7 @@ export default function Location() {
         <div className={`location__container container`}>
           <h2 className="location__title title">Де нас знайти?</h2>
           <p className="location__paragraph">
-            м. Борислав, вулиця Трускавецька 90, Львівська область
+            м. Борислав, вулиця Трускавецька 90В, Львівська область
           </p>
           <div className="btn__container intro__button button">
             <a href="https://maps.app.goo.gl/WBv4rrPLUULx4g9p9" target="_blank">
