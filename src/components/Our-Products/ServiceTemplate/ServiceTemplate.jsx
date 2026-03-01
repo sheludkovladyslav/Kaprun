@@ -25,7 +25,7 @@ export default function ServiceTemplate({ img, style, id, side, color, data }) {
         </ul>
 
         <div className="btn__container intro__button button">
-          <HashLink smooth to={"/Info#signup"}>
+          <HashLink smooth to={"/info#signup"}>
             Записатись до Kaprun
           </HashLink>
         </div>

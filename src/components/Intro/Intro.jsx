@@ -24,7 +24,7 @@ export const Intro = () => {
       </p>
 
       <div className="btn__container intro__button button">
-        <HashLink smooth to={"/Info#enroll"} className="">
+        <HashLink smooth to={"/info#enroll"} className="">
           Звернутися до сервісного партнера
         </HashLink>
       </div>

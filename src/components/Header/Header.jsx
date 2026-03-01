@@ -44,7 +44,7 @@ export default function Header() {
                 </HashLink>
               </li>
               <li className="menu__item ">
-                <Link to={"/Products"} onClick={linkClicked}>
+                <Link to={"/products"} onClick={linkClicked}>
                   Наші послуги
                 </Link>
               </li>
@@ -57,7 +57,7 @@ export default function Header() {
 
             <ul className="menu__buttons">
               <li className="menu__item menu__button button">
-                <HashLink smooth to={"/Info#signup"} onClick={linkClicked}>
+                <HashLink smooth to={"/info#signup"} onClick={linkClicked}>
                   Запис
                 </HashLink>
               </li>

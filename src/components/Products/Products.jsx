@@ -31,7 +31,7 @@ export default function Products() {
         </ul>
 
         <div className="btn__container products__button button">
-          <HashLink smooth to={"/Products#overview"}>
+          <HashLink smooth to={"/products#overview"}>
             Більше про послуги
           </HashLink>
         </div>

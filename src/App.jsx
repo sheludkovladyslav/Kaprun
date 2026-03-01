@@ -21,8 +21,8 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
-          <Route path="/Info" element={<Info />} />
-          <Route path="/Products" element={<OurProducts />} />
+          <Route path="/info" element={<Info />} />
+          <Route path="/products" element={<OurProducts />} />
         </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>

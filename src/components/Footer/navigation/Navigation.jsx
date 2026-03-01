@@ -12,12 +12,12 @@ export default function Navigation() {
             </HashLink>
           </li>
           <li className="navigation__item">
-            <HashLink smooth to={"/Products#overview"}>
+            <HashLink smooth to={"/products#overview"}>
               Наші послуги
             </HashLink>
           </li>
           <li className="navigation__item">
-            <HashLink smooth to={"/Info#signup"}>
+            <HashLink smooth to={"/info#signup"}>
               Запис
             </HashLink>
           </li>

@@ -22,7 +22,7 @@ export default function About() {
           діагностичне обладнання та індивідуальний підхід до кожного автом
         </p>
         <div className="btn__container about__button button">
-          <HashLink smooth to={"/Products#overview"}>
+          <HashLink smooth to={"/products#overview"}>
             Більше про послуги
           </HashLink>{" "}
         </div>

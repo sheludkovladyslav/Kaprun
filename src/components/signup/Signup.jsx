@@ -22,7 +22,7 @@ export default function Signup() {
           Kaprun.
         </p>
         <div className="btn__container intro__button button">
-          <HashLink smooth to={"/Info#signup"}>
+          <HashLink smooth to={"/info#signup"}>
             Записатись до Kaprun
           </HashLink>
         </div>
